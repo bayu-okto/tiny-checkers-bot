@@ -2,7 +2,7 @@ import json,os,sys,urllib.request
 U=os.environ["MAKEFUN_ENV_URL"]
 E=8
 F=11
-C=250000
+C=120000
 I=100000
 W=10000
 R={1:(2,3),2:(0,1,2,3),3:(0,1),4:(0,1,2,3)}
